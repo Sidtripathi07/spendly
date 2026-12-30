@@ -4,7 +4,7 @@ from pathlib import Path
 
 from werkzeug.security import generate_password_hash
 
-DB_PATH = Path(__file__).resolve().parent.parent / "expense_tracker.db"
+DB_PATH = Path(__file__).resolve().parent.parent / "spendly.db"
 
 CATEGORIES = (
     "Food",
